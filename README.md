@@ -9,3 +9,12 @@ pnpm run start
 pnpm run start test-data.js
 pnpm run start test-data.ts
 ```
+
+## Debug
+
+```SHELL
+DEBUG=NODE pnpm run start
+DEBUG=PARSE pnpm run start
+DEBUG=FUNCTION pnpm run start
+DEBUG=NODE,PARSE,FUNCTION pnpm run start
+```

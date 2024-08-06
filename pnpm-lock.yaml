@@ -10,6 +10,9 @@ importers:
       "@swc/core":
         specifier: ^1.7.6
         version: 1.7.6
+      debug:
+        specifier: ^4.3.6
+        version: 4.3.6
       fs-extra:
         specifier: ^11.2.0
         version: 11.2.0
@@ -129,6 +132,18 @@ packages:
         integrity: sha512-wBJA+SdtkbFhHjTMYH+dEH1y4VpfGdAc2Kw/LK09i9bXd/K6j6PkDcFCEzb6iVfZMkPRrl/q0e3toqTAJdkIVA==,
       }
 
+  debug@4.3.6:
+    resolution:
+      {
+        integrity: sha512-O/09Bd4Z1fBrU4VzkhFqVgpPzaGbw6Sm9FEkBT1A/YBXQFGuuSxa1dN2nxgxS34JmKXqYx8CZAwEVoJFImUXIg==,
+      }
+    engines: { node: ">=6.0" }
+    peerDependencies:
+      supports-color: "*"
+    peerDependenciesMeta:
+      supports-color:
+        optional: true
+
   fs-extra@11.2.0:
     resolution:
       {
@@ -146,6 +161,12 @@ packages:
     resolution:
       {
         integrity: sha512-5dgndWOriYSm5cnYaJNhalLNDKOqFwyDB/rr1E9ZsGciGvKPs8R2xYGCacuf3z6K1YKDz182fd+fY3cn3pMqXQ==,
+      }
+
+  ms@2.1.2:
+    resolution:
+      {
+        integrity: sha512-sGkPx+VjMtmA6MX27oA4FBFELFCZZ4S4XqeGOXCv68tT+jb3vk/RyaKWP0PTKyWtmLSM0b+adUTEvbs1PEaH2w==,
       }
 
   universalify@2.0.1:
@@ -208,6 +229,10 @@ snapshots:
     dependencies:
       "@swc/counter": 0.1.3
 
+  debug@4.3.6:
+    dependencies:
+      ms: 2.1.2
+
   fs-extra@11.2.0:
     dependencies:
       graceful-fs: 4.2.11
@@ -221,5 +246,7 @@ snapshots:
       universalify: 2.0.1
     optionalDependencies:
       graceful-fs: 4.2.11
+
+  ms@2.1.2: {}
 
   universalify@2.0.1: {}
